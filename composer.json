@@ -1,0 +1,32 @@
+{
+  "name": "cnpjcomletras/valida-cnpj-alfanumerico",
+  "description": "Validação, formatação e geração de CNPJ alfanumérico (IN RFB nº 2.229/2024) — zero dependências.",
+  "type": "library",
+  "license": "MIT",
+  "keywords": ["cnpj", "cnpj-alfanumerico", "receita-federal", "validador", "brasil"],
+  "authors": [
+    { "name": "CNPJcomLetras.com.br", "email": "contato@cnpjcomletras.com.br", "homepage": "https://cnpjcomletras.com.br" }
+  ],
+  "homepage": "https://cnpjcomletras.com.br",
+  "support": {
+    "issues": "https://github.com/andrehenrique311085-debug/valida-cnpj-alfanumerico-php/issues",
+    "source": "https://github.com/andrehenrique311085-debug/valida-cnpj-alfanumerico-php"
+  },
+  "require": {
+    "php": ">=7.4"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^9 || ^10 || ^11"
+  },
+  "autoload": {
+    "psr-4": {
+      "CnpjComLetras\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "CnpjComLetras\\Tests\\": "tests/"
+    }
+  },
+  "minimum-stability": "stable"
+}
